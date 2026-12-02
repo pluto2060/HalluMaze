@@ -52,7 +52,7 @@ def _call_openrouter(self, prompt, max_tokens, system, PromptBuilder):
         api_key=api_key,
         base_url=OPENROUTER_BASE,
         default_headers={
-            "HTTP-Referer": "https://github.com/jaytoone/HalluMaze",
+            "HTTP-Referer": "https://github.com/pluto2060/HalluMaze",
             "X-Title": "HalluMaze Benchmark",
         },
     )

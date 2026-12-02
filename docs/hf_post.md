@@ -120,7 +120,7 @@ Key lesson: LLM self-correction alone (v1) fails. External grounding via determi
 
 **Dataset**: All 600 trial records (raw responses, step logs, per-trial metrics) are available at `Be2Jay/hallumaze-benchmark` on HuggingFace.
 
-**Code**: [github.com/jaytoone/HalluMaze](https://github.com/jaytoone/HalluMaze) — run your own model with one command. New maze seeds are generated on demand, so there is no risk of test set contamination.
+**Code**: [github.com/pluto2060/HalluMaze](https://github.com/pluto2060/HalluMaze) — run your own model with one command. New maze seeds are generated on demand, so there is no risk of test set contamination.
 
 **arXiv preprint**: Available in the repository (`docs/hallumaze_arxiv.tex`).
 

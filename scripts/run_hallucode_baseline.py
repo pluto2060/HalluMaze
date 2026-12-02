@@ -58,7 +58,7 @@ def call_openrouter(prompt, model_id, system="", max_tokens=4000):
     import requests
     headers = {
         "Authorization": f"Bearer {os.environ['OPENROUTER_API_KEY']}",
-        "HTTP-Referer": "https://github.com/jaytoone/HalluMaze",
+        "HTTP-Referer": "https://github.com/pluto2060/HalluMaze",
         "Content-Type": "application/json",
     }
     payload = {

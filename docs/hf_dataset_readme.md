@@ -21,7 +21,7 @@ size_categories:
 
 **Paper**: HalluMaze — Maze Navigation Benchmark for LLM Metacognitive Error Recovery
 **Target**: NeurIPS 2026 Evaluations & Datasets (E&D) Track
-**GitHub**: https://github.com/jaytoone/HalluMaze
+**GitHub**: https://github.com/pluto2060/HalluMaze
 **Demo**: https://huggingface.co/spaces/Be2Jay/hallumaze
 
 ---
@@ -154,7 +154,7 @@ python scripts/build_final_analysis.py
   author={Be2Jay},
   year={2026},
   note={NeurIPS 2026 Evaluations \& Datasets Track (under submission)},
-  url={https://github.com/jaytoone/HalluMaze}
+  url={https://github.com/pluto2060/HalluMaze}
 }
 ```
 

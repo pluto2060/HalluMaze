@@ -1,6 +1,6 @@
 # HalluMaze: A Maze Navigation Benchmark for LLM Metacognitive Error Recovery
 **Draft**: 2026-03-25 v1.5 | **Target**: NeurIPS 2026 Datasets & Benchmarks / EMNLP Findings
-**Author**: Jayone (Be2Jay) | **Code**: https://github.com/jaytoone/HalluMaze | **Data**: https://huggingface.co/datasets/Be2Jay/hallumaze-benchmark | **Demo**: https://huggingface.co/spaces/Be2Jay/hallumaze
+**Author**: Jayone (Be2Jay) | **Code**: https://github.com/pluto2060/HalluMaze | **Data**: https://huggingface.co/datasets/Be2Jay/hallumaze-benchmark | **Demo**: https://huggingface.co/spaces/Be2Jay/hallumaze
 
 ---
 

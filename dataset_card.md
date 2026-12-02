@@ -75,9 +75,9 @@ HalluMaze measures **metacognitive error recovery** in LLMs through maze navigat
 
 **Key finding**: A random walk agent (MEI=0.900) outperforms all 13 tested LLMs (best: Claude-Sonnet-4.5, MEI=0.783), revealing a systematic deficit in metacognitive error recovery across all model families and cost tiers. SR (solve rate) and MEI (metacognitive quality) are orthogonal — a model can win more mazes while recovering from errors less reliably.
 
-- **Paper**: [HalluMaze: A Maze Navigation Benchmark for LLM Metacognitive Error Recovery](https://github.com/jaytoone/HalluMaze)
+- **Paper**: [HalluMaze: A Maze Navigation Benchmark for LLM Metacognitive Error Recovery](https://github.com/pluto2060/HalluMaze)
 - **Demo**: [HuggingFace Space](https://huggingface.co/spaces/Be2Jay/hallumaze)
-- **GitHub**: [jaytoone/HalluMaze](https://github.com/jaytoone/HalluMaze)
+- **GitHub**: [pluto2060/HalluMaze](https://github.com/pluto2060/HalluMaze)
 
 ## Leaderboard (MEI ↑)
 
@@ -198,7 +198,7 @@ Weight sensitivity: 625-configuration grid search (±50% per weight) confirms ra
   title   = {HalluMaze: A Maze Navigation Benchmark for LLM Metacognitive Error Recovery},
   author  = {Jayone},
   year    = {2026},
-  url     = {https://github.com/jaytoone/HalluMaze}
+  url     = {https://github.com/pluto2060/HalluMaze}
 }
 ```
 

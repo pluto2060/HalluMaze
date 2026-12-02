@@ -1,7 +1,7 @@
 # HalluMaze — Miro Project
 
 **프로젝트**: HalluMaze — Maze Navigation Benchmark for LLM Metacognitive Error Recovery
-**GitHub**: https://github.com/jaytoone/HalluMaze
+**GitHub**: https://github.com/pluto2060/HalluMaze
 **Target**: NeurIPS 2026
 
 ---
@@ -123,6 +123,6 @@ source ~/.claude/env/shared.env
 
 ## Git Workflow
 
-- Remote: https://github.com/jaytoone/HalluMaze.git
+- Remote: https://github.com/pluto2060/HalluMaze.git
 - Branch: main
 - Commit format: see ~/.claude/CLAUDE.md (global)
