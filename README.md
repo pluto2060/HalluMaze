@@ -178,7 +178,7 @@ HalluMaze/
   author  = {Be2Jay},
   year    = {2026},
   note    = {NeurIPS 2026 Datasets \& Benchmarks Track (under submission)},
-  url     = {https://github.com/jaytoone/HalluMaze}
+  url     = {https://github.com/pluto2060/HalluMaze}
 }
 ```
 
